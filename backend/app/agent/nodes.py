@@ -805,7 +805,11 @@ def _fallback_brief_narrative(
             top_skills_to_prioritize=top_sk,
             sourcing_strategy=(
                 f"Target active candidates in {location} highlighting top requested skills "
-                f"and transparent pay aligned with the {band_str} interquartile band."
+                + (
+                    f"and transparent pay aligned with the {band_str} interquartile band."
+                    if q1 is not None and q3 is not None
+                    else "and gather live compensation benchmarks once salary disclosures are available."
+                )
             ),
             rationale="Grounded in observed posting volume, employer concentration, and salary quartiles.",
         ),

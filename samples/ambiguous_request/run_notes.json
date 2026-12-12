@@ -1,0 +1,74 @@
+{
+  "thread_id": "sample-ambiguous-request",
+  "generated_at": "2026-12-12T13:28:27.813647Z",
+  "questions_asked": [
+    {
+      "id": "q_role",
+      "field": "role",
+      "question": "What specific type of Engineer are you hiring for?",
+      "input_type": "radio",
+      "options": [
+        "Software Engineer",
+        "Civil Engineer",
+        "Mechanical Engineer",
+        "Electrical Engineer",
+        "Data Engineer",
+        "Other"
+      ],
+      "required": true
+    },
+    {
+      "id": "q_location",
+      "field": "location",
+      "question": "Which specific location within 'Texas' should be researched?",
+      "input_type": "radio",
+      "options": [
+        "Austin, Texas",
+        "Dallas, Texas",
+        "Houston, Texas",
+        "Entire Texas",
+        "Other"
+      ],
+      "required": true
+    }
+  ],
+  "answers_received": {
+    "q_role": "Software Engineer",
+    "q_location": "Austin, Texas"
+  },
+  "qa_history": [
+    {
+      "question_id": "q_role",
+      "field": "role",
+      "question": "What specific type of Engineer are you hiring for?",
+      "answer": "Software Engineer"
+    },
+    {
+      "question_id": "q_location",
+      "field": "location",
+      "question": "Which specific location within 'Texas' should be researched?",
+      "answer": "Austin, Texas"
+    }
+  ],
+  "search_queries_executed": [
+    "Software Engineer @ Austin, Texas (p1, us)",
+    "Software Developer @ Austin, Texas (p1, us)",
+    "Application Developer @ Austin, Texas (p1, us)",
+    "Backend Software Engineer @ Austin, Texas (p1, us)"
+  ],
+  "raw_postings_retrieved": 0,
+  "unique_postings_analyzed": 0,
+  "retry_count": 0,
+  "batch_processing_used": false,
+  "batch_count": 0,
+  "assumptions": [
+    "Defaulted currency to USD based on target location 'Austin, Texas' (not explicitly specified by user)."
+  ],
+  "limitations": [
+    "Retrieved 0 unique postings after 0 search broadening retry(ies), which is below the configured target of 30.",
+    "Job postings measure advertised hiring demand and do not directly measure qualified candidate supply."
+  ],
+  "errors": [
+    "Adzuna API credentials (ADZUNA_APP_ID and ADZUNA_APP_KEY) are not configured."
+  ]
+}
