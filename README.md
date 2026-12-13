@@ -169,10 +169,8 @@ backend\.venv\Scripts\python.exe backend\scripts\generate_samples.py
 
 ## Sample Runs
 
-- `samples/clear_request/` (`Data Analyst`, `Bangalore`, `Mid-level`, `INR`): skips clarification and executes directly.
-- `samples/ambiguous_request/` (`Engineer`, `Texas`): pauses via `interrupt()`, collects `"Software Engineer"` and `"Austin, Texas"`, resumes via `Command(resume=...)` on the same thread, and records the location-derived `USD` currency assumption.
-
-> **Note on Current Sample Files:** In the build environment where `GEMINI_API_KEY` and `ADZUNA_APP_ID`/`ADZUNA_APP_KEY` were not set, running `generate_samples.py` honestly recorded `0` postings and the missing-credential error rather than fabricating any job data. Once credentials are added to `.env`, re-running `generate_samples.py` populates both samples with live Adzuna & Gemini results.
+- `samples/clear_request/` (`Data Analyst`, `Bangalore`, `Mid-level`, `INR`): skips clarification and analyzes **151 unique live Adzuna postings** (180 raw retrieved; `INR 1,325,000` median salary; top skills: SQL, Data Analysis, Business Intelligence).
+- `samples/ambiguous_request/` (`Engineer`, `Texas`): pauses via `interrupt()`, collects `"Software Engineer"` and `"Austin, Texas"`, resumes via `Command(resume=...)` on the same thread, records the location-derived `USD` currency assumption, and analyzes **179 unique live Adzuna postings** (200 raw retrieved; `$144,826` median salary; top skills: Artificial Intelligence, Software Engineering, Software Development).
 
 ---
 

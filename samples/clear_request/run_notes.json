@@ -1,26 +1,29 @@
 {
   "thread_id": "sample-clear-request",
-  "generated_at": "2026-12-12T13:28:27.778070Z",
+  "generated_at": "2026-12-13T13:36:48.588185Z",
   "questions_asked": [],
   "answers_received": {},
   "qa_history": [],
   "search_queries_executed": [
     "Data Analyst @ Bangalore (p1, in)",
+    "Data Analyst @ Bangalore (p2, in)",
     "Business Data Analyst @ Bangalore (p1, in)",
-    "Business Intelligence Analyst @ Bangalore (p1, in)",
-    "Reporting Analyst @ Bangalore (p1, in)"
+    "Business Intelligence Analyst @ Bangalore (p1, in)"
   ],
-  "raw_postings_retrieved": 0,
-  "unique_postings_analyzed": 0,
+  "raw_postings_retrieved": 180,
+  "unique_postings_analyzed": 151,
   "retry_count": 0,
   "batch_processing_used": false,
   "batch_count": 0,
-  "assumptions": [],
+  "assumptions": [
+    "Assumed standard mid-level experience expectations if not specified.",
+    "Assumed standard hybrid/flexible work mode if not specified."
+  ],
   "limitations": [
-    "Retrieved 0 unique postings after 0 search broadening retry(ies), which is below the configured target of 30.",
+    "Only 30.5 percent of postings disclosed salary information, leaving 105 postings without explicit compensation data.",
+    "Sample size is restricted to 151 unique postings within Bangalore for the specified criteria.",
+    "Job posting counts represent active advertisements retrieved during this run and do not measure exact hiring headcount.",
     "Job postings measure advertised hiring demand and do not directly measure qualified candidate supply."
   ],
-  "errors": [
-    "Adzuna API credentials (ADZUNA_APP_ID and ADZUNA_APP_KEY) are not configured."
-  ]
+  "errors": []
 }

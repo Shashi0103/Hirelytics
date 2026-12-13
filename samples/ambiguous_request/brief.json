@@ -8,24 +8,75 @@
     "currency": "USD",
     "additional_requirements": null
   },
-  "executive_summary": "No active job postings were retrieved for Software Engineer in Austin, Texas during this run. This prevents quantitative compensation and skill benchmarking without broader search parameters or API connectivity. Review run notes and credentials before relaunching.",
+  "executive_summary": "The Austin, Texas software engineering market shows solid activity with 179 total unique postings and a 100% salary disclosure rate. Compensation is competitive, featuring a median salary of $144,826.16 and a middle 50% range between $117,182.67 and $175,582.54.",
   "demand_analysis": {
-    "total_unique_postings": 0,
-    "posted_last_7_days": 0,
-    "posted_last_30_days": 0,
-    "top_employers": [],
+    "total_unique_postings": 179,
+    "posted_last_7_days": 51,
+    "posted_last_30_days": 89,
+    "top_employers": [
+      {
+        "company": "Oracle Corporation",
+        "posting_count": 12,
+        "share_pct": 6.7
+      },
+      {
+        "company": "Elastic",
+        "posting_count": 12,
+        "share_pct": 6.7
+      },
+      {
+        "company": "Oracle",
+        "posting_count": 9,
+        "share_pct": 5.0
+      },
+      {
+        "company": "Charles Schwab",
+        "posting_count": 5,
+        "share_pct": 2.8
+      },
+      {
+        "company": "IBM",
+        "posting_count": 4,
+        "share_pct": 2.2
+      },
+      {
+        "company": "Levi, Ray & Shoup",
+        "posting_count": 4,
+        "share_pct": 2.2
+      },
+      {
+        "company": "Hired Recruiters",
+        "posting_count": 4,
+        "share_pct": 2.2
+      },
+      {
+        "company": "Year Up United",
+        "posting_count": 4,
+        "share_pct": 2.2
+      },
+      {
+        "company": "Maximus Inc.",
+        "posting_count": 3,
+        "share_pct": 1.7
+      },
+      {
+        "company": "Procore",
+        "posting_count": 3,
+        "share_pct": 1.7
+      }
+    ],
     "recency_distribution": [
       {
         "label": "Last 7 days",
-        "count": 0
+        "count": 51
       },
       {
         "label": "8-30 days",
-        "count": 0
+        "count": 38
       },
       {
         "label": "30+ days",
-        "count": 0
+        "count": 90
       },
       {
         "label": "Undated",
@@ -37,69 +88,254 @@
   "compensation_analysis": {
     "currency": "USD",
     "period": "annual",
-    "minimum_salary": null,
-    "maximum_salary": null,
-    "median_salary": null,
-    "q1_salary": null,
-    "q3_salary": null,
-    "middle_50_low": null,
-    "middle_50_high": null,
-    "salary_disclosing_postings": 0,
-    "total_postings": 0,
-    "salary_disclosure_pct": 0.0,
+    "minimum_salary": 56883.09,
+    "maximum_salary": 299000.0,
+    "median_salary": 144826.16,
+    "q1_salary": 117182.67,
+    "q3_salary": 175582.54,
+    "middle_50_low": 117182.67,
+    "middle_50_high": 175582.54,
+    "salary_disclosing_postings": 179,
+    "total_postings": 179,
+    "salary_disclosure_pct": 100.0,
     "excluded_non_comparable_count": 0,
     "normalization_notes": [
       "Postings without disclosed salaries were excluded from statistics (never treated as zero)."
     ]
   },
-  "skills": [],
-  "top_employers": [],
-  "market_insights": [
+  "skills": [
     {
-      "title": "Market Demand & Recency",
-      "description": "0 unique active postings were observed, including 0 posted within the last 7 days.",
-      "confidence": "Low",
-      "supporting_postings_count": 0,
-      "supporting_evidence": "Active advertisements from 0 top employers; leading employer 'N/A' accounts for 0 posting(s).",
-      "source_references": []
+      "skill": "Artificial Intelligence",
+      "posting_count": 35,
+      "percentage": 19.6,
+      "confidence": "High"
     },
     {
-      "title": "Compensation & Pay Transparency",
-      "description": "Compensation data is sparsely disclosed across retrieved postings.",
-      "confidence": "Low",
-      "supporting_postings_count": 0,
-      "supporting_evidence": "0 of 0 postings (0.0%) disclosed comparable USD compensation.",
-      "source_references": []
+      "skill": "Software Engineering",
+      "posting_count": 29,
+      "percentage": 16.2,
+      "confidence": "High"
+    },
+    {
+      "skill": "Software Development",
+      "posting_count": 18,
+      "percentage": 10.1,
+      "confidence": "High"
+    },
+    {
+      "skill": "Full-Stack",
+      "posting_count": 17,
+      "percentage": 9.5,
+      "confidence": "High"
+    },
+    {
+      "skill": "Cloud Computing",
+      "posting_count": 14,
+      "percentage": 7.8,
+      "confidence": "High"
+    },
+    {
+      "skill": "Java",
+      "posting_count": 10,
+      "percentage": 5.6,
+      "confidence": "High"
+    },
+    {
+      "skill": "Automation",
+      "posting_count": 8,
+      "percentage": 4.5,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Backend Development",
+      "posting_count": 8,
+      "percentage": 4.5,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Debugging",
+      "posting_count": 8,
+      "percentage": 4.5,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Linux",
+      "posting_count": 8,
+      "percentage": 4.5,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Python",
+      "posting_count": 8,
+      "percentage": 4.5,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "REST APIs",
+      "posting_count": 7,
+      "percentage": 3.9,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Software Architecture",
+      "posting_count": 7,
+      "percentage": 3.9,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Software Testing",
+      "posting_count": 7,
+      "percentage": 3.9,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "C#",
+      "posting_count": 5,
+      "percentage": 2.8,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Distributed Systems",
+      "posting_count": 5,
+      "percentage": 2.8,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Full-Stack Development",
+      "posting_count": 5,
+      "percentage": 2.8,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "Oracle Cloud Infrastructure",
+      "posting_count": 5,
+      "percentage": 2.8,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "React",
+      "posting_count": 5,
+      "percentage": 2.8,
+      "confidence": "Medium"
+    },
+    {
+      "skill": "System Integration",
+      "posting_count": 5,
+      "percentage": 2.8,
+      "confidence": "Medium"
+    }
+  ],
+  "top_employers": [
+    {
+      "company": "Oracle Corporation",
+      "posting_count": 12,
+      "share_pct": 6.7
+    },
+    {
+      "company": "Elastic",
+      "posting_count": 12,
+      "share_pct": 6.7
+    },
+    {
+      "company": "Oracle",
+      "posting_count": 9,
+      "share_pct": 5.0
+    },
+    {
+      "company": "Charles Schwab",
+      "posting_count": 5,
+      "share_pct": 2.8
+    },
+    {
+      "company": "IBM",
+      "posting_count": 4,
+      "share_pct": 2.2
+    },
+    {
+      "company": "Levi, Ray & Shoup",
+      "posting_count": 4,
+      "share_pct": 2.2
+    },
+    {
+      "company": "Hired Recruiters",
+      "posting_count": 4,
+      "share_pct": 2.2
+    },
+    {
+      "company": "Year Up United",
+      "posting_count": 4,
+      "share_pct": 2.2
+    },
+    {
+      "company": "Maximus Inc.",
+      "posting_count": 3,
+      "share_pct": 1.7
+    },
+    {
+      "company": "Procore",
+      "posting_count": 3,
+      "share_pct": 1.7
+    }
+  ],
+  "market_insights": [
+    {
+      "title": "High Demand for Artificial Intelligence Skills",
+      "description": "Artificial Intelligence is the most frequently requested skill, appearing in 19.6% of all active postings in the market.",
+      "confidence": "High",
+      "supporting_postings_count": 35,
+      "supporting_evidence": "Appears in 35 out of 179 total postings.",
+      "source_references": [
+        "5996272974",
+        "5996272946"
+      ]
+    },
+    {
+      "title": "Top Employers Driving Market Volume",
+      "description": "Oracle Corporation and Elastic lead employer demand in the region, each representing 6.7% of the total active posting volume.",
+      "confidence": "High",
+      "supporting_postings_count": 24,
+      "supporting_evidence": "Oracle Corporation and Elastic each account for 12 postings.",
+      "source_references": [
+        "Oracle Corporation",
+        "Elastic"
+      ]
     }
   ],
   "recommendations": {
     "suggested_job_title": "Software Engineer",
-    "suggested_salary_band": "Insufficient salary disclosures",
-    "top_skills_to_prioritize": [],
-    "sourcing_strategy": "Target active candidates in Austin, Texas highlighting top requested skills and gather live compensation benchmarks once salary disclosures are available.",
-    "rationale": "Grounded in observed posting volume, employer concentration, and salary quartiles."
+    "suggested_salary_band": "$117,182 - $175,582 USD",
+    "top_skills_to_prioritize": [
+      "Artificial Intelligence",
+      "Software Engineering",
+      "Software Development",
+      "Full-Stack",
+      "Cloud Computing"
+    ],
+    "sourcing_strategy": "Target candidates with modern full-stack and cloud computing competencies, while emphasizing AI capabilities to attract top-tier talent in the competitive Austin market.",
+    "rationale": "Grounded in the middle 50% salary spread ($117,182.67 to $175,582.54) and top skill prevalence led by Artificial Intelligence (19.6%) and Software Engineering (16.2%)."
   },
   "hiring_outlook": {
-    "category": "Hard to fill",
-    "one_line_reason": "Zero matching postings were returned; niche specificity or thin local market requires broadening.",
-    "confidence": "Low",
+    "category": "Competitive",
+    "one_line_reason": "179 active postings across multiple employers indicate multi-employer competition where compensation and clear skill positioning matter.",
+    "confidence": "High",
     "proxy_disclaimer": "Job-posting volume is only a proxy for market demand and does not directly measure the supply of available qualified candidates."
   },
   "run_notes": {
     "thread_id": "sample-ambiguous-request",
-    "generated_at": "2026-12-12T13:28:27.813647Z",
+    "generated_at": "2026-12-13T13:37:31.807447Z",
     "questions_asked": [
       {
         "id": "q_role",
         "field": "role",
-        "question": "What specific type of Engineer are you hiring for?",
+        "question": "What specific engineering discipline are you hiring for?",
         "input_type": "radio",
         "options": [
           "Software Engineer",
-          "Civil Engineer",
-          "Mechanical Engineer",
-          "Electrical Engineer",
+          "Backend Engineer",
           "Data Engineer",
+          "DevOps Engineer",
+          "Mechanical Engineer",
+          "Civil Engineer",
           "Other"
         ],
         "required": true
@@ -107,16 +343,31 @@
       {
         "id": "q_location",
         "field": "location",
-        "question": "Which specific location within 'Texas' should be researched?",
+        "question": "Which specific city or region in Texas are you targeting for this role?",
         "input_type": "radio",
         "options": [
           "Austin, Texas",
           "Dallas, Texas",
           "Houston, Texas",
-          "Entire Texas",
+          "San Antonio, Texas",
+          "Entire State of Texas (Remote/Anywhere)",
           "Other"
         ],
         "required": true
+      },
+      {
+        "id": "q_seniority",
+        "field": "seniority",
+        "question": "What is the expected seniority level for this position?",
+        "input_type": "radio",
+        "options": [
+          "Junior",
+          "Mid-level",
+          "Senior",
+          "Lead / Principal",
+          "Other"
+        ],
+        "required": false
       }
     ],
     "answers_received": {
@@ -127,63 +378,816 @@
       {
         "question_id": "q_role",
         "field": "role",
-        "question": "What specific type of Engineer are you hiring for?",
+        "question": "What specific engineering discipline are you hiring for?",
         "answer": "Software Engineer"
       },
       {
         "question_id": "q_location",
         "field": "location",
-        "question": "Which specific location within 'Texas' should be researched?",
+        "question": "Which specific city or region in Texas are you targeting for this role?",
         "answer": "Austin, Texas"
       }
     ],
     "search_queries_executed": [
       "Software Engineer @ Austin, Texas (p1, us)",
+      "Software Engineer @ Austin, Texas (p2, us)",
       "Software Developer @ Austin, Texas (p1, us)",
-      "Application Developer @ Austin, Texas (p1, us)",
-      "Backend Software Engineer @ Austin, Texas (p1, us)"
+      "Full Stack Software Engineer @ Austin, Texas (p1, us)"
     ],
-    "raw_postings_retrieved": 0,
-    "unique_postings_analyzed": 0,
+    "raw_postings_retrieved": 200,
+    "unique_postings_analyzed": 179,
     "retry_count": 0,
     "batch_processing_used": false,
     "batch_count": 0,
     "assumptions": [
+      "Clarification for 'seniority' was left blank; proceeded with 'broad default'.",
       "Defaulted currency to USD based on target location 'Austin, Texas' (not explicitly specified by user)."
     ],
     "limitations": [
-      "Retrieved 0 unique postings after 0 search broadening retry(ies), which is below the configured target of 30.",
+      "Sample size is limited to 179 unique postings within the specified geographic scope of Austin, Texas.",
+      "Data reflects point-in-time active advertisements which may fluctuate over time.",
       "Job postings measure advertised hiring demand and do not directly measure qualified candidate supply."
     ],
-    "errors": [
-      "Adzuna API credentials (ADZUNA_APP_ID and ADZUNA_APP_KEY) are not configured."
-    ]
+    "errors": []
   },
   "qa_history": [
     {
       "question_id": "q_role",
       "field": "role",
-      "question": "What specific type of Engineer are you hiring for?",
+      "question": "What specific engineering discipline are you hiring for?",
       "answer": "Software Engineer"
     },
     {
       "question_id": "q_location",
       "field": "location",
-      "question": "Which specific location within 'Texas' should be researched?",
+      "question": "Which specific city or region in Texas are you targeting for this role?",
       "answer": "Austin, Texas"
     }
   ],
-  "postings_analyzed": 0,
+  "postings_analyzed": 179,
   "assumptions": [
+    "Clarification for 'seniority' was left blank; proceeded with 'broad default'.",
     "Defaulted currency to USD based on target location 'Austin, Texas' (not explicitly specified by user)."
   ],
   "data_sources": [
-    "Adzuna Jobs API (no postings returned)"
+    "Adzuna Jobs API"
   ],
   "limitations": [
-    "Retrieved 0 unique postings after 0 search broadening retry(ies), which is below the configured target of 30.",
+    "Sample size is limited to 179 unique postings within the specified geographic scope of Austin, Texas.",
+    "Data reflects point-in-time active advertisements which may fluctuate over time.",
     "Job postings measure advertised hiring demand and do not directly measure qualified candidate supply."
   ],
-  "source_postings": [],
-  "markdown_report": "# Talent Market Intelligence Brief: Software Engineer\n**Location:** Austin, Texas | **Currency:** USD\n*Generated by Hirelytics \u2014 Know the market. Hire smarter. (2026-12-12T13:28:27.813647Z)*\n\n## Executive Summary\nNo active job postings were retrieved for Software Engineer in Austin, Texas during this run. This prevents quantitative compensation and skill benchmarking without broader search parameters or API connectivity. Review run notes and credentials before relaunching.\n\n## Hiring Outlook\n- **Rating:** **Hard to fill** (Confidence: Low)\n- **Assessment:** Zero matching postings were returned; niche specificity or thin local market requires broadening.\n- **Methodology Note:** Job-posting volume is only a proxy for market demand and does not directly measure the supply of available qualified candidates.\n\n## Demand & Posting Volume\n- **Total Unique Postings Analyzed:** 0\n- **Posted in Last 7 Days:** 0\n- **Posted in Last 30 Days:** 0\n- *Job posting counts reflect active advertisements retrieved during this run and serve as a proxy for demand rather than exact hiring headcount.*\n\n## Compensation Benchmarks (USD, annual)\n- **Salary Disclosure Rate:** 0.0% (0 of 0 postings)\n- **Median Salary:** N/A\n- **Middle 50% Band (Q1\u2013Q3):** N/A \u2013 N/A\n- **Observed Range (Min\u2013Max):** N/A \u2013 N/A\n- *Note:* Postings without disclosed salaries were excluded from statistics (never treated as zero).\n\n## Most Requested Skills\n- No skills could be extracted from the available postings.\n\n## Evidence-Backed Market Insights\n### 1. Market Demand & Recency *(Confidence: Low | Supporting postings: 0)*\n0 unique active postings were observed, including 0 posted within the last 7 days.\n- **Evidence:** Active advertisements from 0 top employers; leading employer 'N/A' accounts for 0 posting(s).\n- **Sources:** Dataset aggregate\n\n### 2. Compensation & Pay Transparency *(Confidence: Low | Supporting postings: 0)*\nCompensation data is sparsely disclosed across retrieved postings.\n- **Evidence:** 0 of 0 postings (0.0%) disclosed comparable USD compensation.\n- **Sources:** Dataset aggregate\n\n## Recommendations\n- **Suggested Job Title:** Software Engineer\n- **Suggested Salary Band:** Insufficient salary disclosures\n- **Top Skills to Prioritize:** N/A\n- **Sourcing Strategy:** Target active candidates in Austin, Texas highlighting top requested skills and gather live compensation benchmarks once salary disclosures are available.\n- **Rationale:** Grounded in observed posting volume, employer concentration, and salary quartiles.\n\n## Clarification Q&A\n- **Q (role):** What specific type of Engineer are you hiring for?\n  - **A:** Software Engineer\n- **Q (location):** Which specific location within 'Texas' should be researched?\n  - **A:** Austin, Texas\n\n## Run Notes, Assumptions & Limitations\n- **Thread ID:** `sample-ambiguous-request`\n- **Search Queries Executed:** Software Engineer @ Austin, Texas (p1, us), Software Developer @ Austin, Texas (p1, us), Application Developer @ Austin, Texas (p1, us), Backend Software Engineer @ Austin, Texas (p1, us)\n- **Raw Postings Retrieved:** 0\n- **Unique Postings Analyzed:** 0\n- **Search Broadening Retries:** 0\n- **Batch Processing (>200):** No\n### Assumptions\n- Defaulted currency to USD based on target location 'Austin, Texas' (not explicitly specified by user).\n### Data Sources & Limitations\n- Retrieved 0 unique postings after 0 search broadening retry(ies), which is below the configured target of 30.\n- Job postings measure advertised hiring demand and do not directly measure qualified candidate supply.\n"
+  "source_postings": [
+    {
+      "id": "5996272974",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world\u2019s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You\u2019ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p\u2026",
+      "salary_min": 161000.0,
+      "salary_max": 299000.0,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-09",
+      "source_url": "https://www.adzuna.com/land/ad/5996272974?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": false
+    },
+    {
+      "id": "5996272946",
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "description": "Introduction At IBM Software, we transform client challenges into solutions. Building the world\u2019s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You\u2019ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that p\u2026",
+      "salary_min": 131000.0,
+      "salary_max": 245000.0,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-09",
+      "source_url": "https://www.adzuna.com/land/ad/5996272946?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=94B383DE8325A9C39CCF333A8B7EE119C0489865",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": false
+    },
+    {
+      "id": "5975947797",
+      "title": "Software Engineer",
+      "company": "Jobot",
+      "location": "Austin, Travis County",
+      "description": "TypeScript Developer | Own Full-Stack Architecture in a High-Impact Consulting Environment This Jobot Job is hosted by: Andrew Nguyen Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and sending us your resume. Salary: $120,000 - $150,000 per year A bit about us: We are a high-end technology consulting firm based in the Northern Virginia area. Our customers routinely call upon us to solve some of the largest scale and hardest problems in computer science and software developme\u2026",
+      "salary_min": 120000.0,
+      "salary_max": 150000.0,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-23",
+      "source_url": "https://www.adzuna.com/land/ad/5975947797?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": false
+    },
+    {
+      "id": "5994772344",
+      "title": "Architect Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Bee Cave, Travis County",
+      "description": "Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America\u2019s 100 million homes. We\u2019re all about the Pro, and dedicate our days to helping them streamline operations, scale their businesses, and\u2014ultimately\u2014save time so they can be with their families and live well. While our headquarters are based in Denver, Colorado, our team spans the globe, with teammates across Brazi\u2026",
+      "salary_min": 178099.8,
+      "salary_max": 178099.8,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-08",
+      "source_url": "https://www.adzuna.com/land/ad/5994772344?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5863093215",
+      "title": "Software Engineers - Remote",
+      "company": "Levi, Ray & Shoup",
+      "location": "Bee Cave, Travis County",
+      "description": "Time to get to work! LRS Consulting Services is seeking several experienced Software Engineers for our client in Central Illinois. This is a 6-month contract to hire opportunity for the right person. If you\u2019re that person and if you have the Software Development expertise that we need, submit your resume now! LRS Consulting Services has been delivering IT excellence for over three decades. Our reputation for quality, flexibility, and strong relationships with our clients keeps them turning to u\u2026",
+      "salary_min": 124992.57,
+      "salary_max": 124992.57,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-08-31",
+      "source_url": "https://www.adzuna.com/land/ad/5863093215?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=0A88DFCD95E1904B0FB0CFBD92FC8E5D844B3D7B",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5996233668",
+      "title": "Staff Software Engineer",
+      "company": "dbt Labs",
+      "location": "Bee Cave, Travis County",
+      "description": "From Fivetran\u2019s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We\u2019re proud that more organizations continue to leverage our technology every day to become truly data-driven. Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations un\u2026",
+      "salary_min": 137461.94,
+      "salary_max": 137461.94,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-09",
+      "source_url": "https://www.adzuna.com/land/ad/5996233668?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=3DEFFA7812012CFBA687245655CD15B220ED94EE",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5994422570",
+      "title": "Principal Software Engineer",
+      "company": "Jobot",
+      "location": "Austin, Travis County",
+      "description": "Algorithms - Data Structure - 200M Daily Transactions This Jobot Job is hosted by: Chuck Wirtz Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and sending us your resume. Salary: $175,000 - $225,000 per year A bit about us: For the last 50 years, we have been responsible for the real-time data behind millions of daily travelers across the globe. Why join us? If you love a challenge, working with real engineers, and solving complex problems. Job Details C++ Rust Linux Complex \u2026",
+      "salary_min": 175000.0,
+      "salary_max": 225000.0,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-08",
+      "source_url": "https://www.adzuna.com/land/ad/5994422570?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=63B44792F286656440A774E891C2791392ECF23C",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": false
+    },
+    {
+      "id": "5996234281",
+      "title": "Java Software Engineer",
+      "company": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "description": "At Schwab, you\u2019re empowered to make an impact on your career. Here, innovative thought meets creative problem solving, helping us challenge the status quo and transform the finance industry together. We believe in the importance of in-office collaboration and fully intend for the selected candidate for this role to work on site in the specified location(s). As a Java Software Engineer, you will design and evolve scalable technology solutions that support high-volume, highly available applicatio\u2026",
+      "salary_min": 147700.62,
+      "salary_max": 147700.62,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-09",
+      "source_url": "https://www.adzuna.com/land/ad/5996234281?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5862367266",
+      "title": "Senior Software Engineer - Remote",
+      "company": "Levi, Ray & Shoup",
+      "location": "Bee Cave, Travis County",
+      "description": "Codeworks, an LRS company, is seeking a Senior Software Engineer for a direct\u2011hire, fully remote opportunity supporting one of our client partners. This role offers the opportunity to contribute to the development of modern, cloud\u2011based SaaS solutions within a collaborative and distributed engineering team. Our client is seeking a Senior Software Engineer to support the development of modern, cloud\u2011based SaaS applications for a technology\u2011focused financial software client. This is a full\u2011time, \u2026",
+      "salary_min": 186310.33,
+      "salary_max": 186310.33,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-08-30",
+      "source_url": "https://www.adzuna.com/land/ad/5862367266?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=1DC77E876B10328CBC2A68B5AE8675205703994E",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5994772126",
+      "title": "Senior Staff Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Bee Cave, Travis County",
+      "description": "Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America\u2019s 100 million homes. We\u2019re all about the Pro, and dedicate our days to helping them streamline operations, scale their businesses, and\u2014ultimately\u2014save time so they can be with their families and live well. While our headquarters are based in Denver, Colorado, our team spans the globe, with teammates across Brazi\u2026",
+      "salary_min": 204903.08,
+      "salary_max": 204903.08,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-08",
+      "source_url": "https://www.adzuna.com/land/ad/5994772126?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5988225894",
+      "title": "Senior Software Engineer, Orchestration",
+      "company": "dbt Labs",
+      "location": "Bee Cave, Travis County",
+      "description": "Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, were delivering the data infrastructure layer that helps organizations move, transform, and trust their data \u2014 from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt L\u2026",
+      "salary_min": 98256.67,
+      "salary_max": 98256.67,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-03",
+      "source_url": "https://www.adzuna.com/land/ad/5988225894?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=40AC158D593C42797A60AA3CA9BF05CACFA93097",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5863092561",
+      "title": "Software Engineer II - Remote",
+      "company": "Levi, Ray & Shoup",
+      "location": "Bee Cave, Travis County",
+      "description": "Time to get to work! LRS Consulting Services is seeking several experienced Software Engineers for our client in Central Illinois. This is a 6-month contract to hire opportunity for the right person. If you\u2019re that person and if you have the Software Development expertise that we need, submit your resume now! LRS Consulting Services has been delivering IT excellence for over three decades. Our reputation for quality, flexibility, and strong relationships with our clients keeps them turning to u\u2026",
+      "salary_min": 118032.21,
+      "salary_max": 118032.21,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-08-31",
+      "source_url": "https://www.adzuna.com/land/ad/5863092561?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=B0D8F04D81238831C0D3717F281DB2B640D6C8B4",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5953316538",
+      "title": "Senior Software Engineering Manager",
+      "company": "Maximus Inc.",
+      "location": "Bee Cave, Travis County",
+      "description": "Description & Requirements Join our team as a Senior Manager of Software Engineering to lead a high performing team in delivering innovative IT applications. In this strategic leadership role, you\u2019ll guide a talented team of software engineers across multiple projects, driving excellence in application design, development, and integration. You\u2019ll collaborate closely with delivery and product managers to ensure high-quality, scalable solutions that meet business needs. If youre passionate about \u2026",
+      "salary_min": 112419.16,
+      "salary_max": 112419.16,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-04",
+      "source_url": "https://www.adzuna.com/land/ad/5953316538?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=5E373669C0B56B17B552C711285B2CA901FAC33E",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5989975507",
+      "title": "Wireless Software Engineer",
+      "company": "Congensys Corp.",
+      "location": "Bee Cave, Travis County",
+      "description": "We're Hiring: Wireless Software Engineer Locations: Austin, TX | Cupertino, CA | San Diego, CA | Los Angeles, CA | Redmond, WA Employment Type: W2 Only Interested candidates: Job Overview: We are looking for an experienced Wireless Software Engineer with strong hands-on software development experience in wireless communication systems, 4G LTE, 5G NR, and 3GPP protocol stack implementation. Key Responsibilities: Design, develop, and enhance wireless communication software using C/C++ and Python.\u2026",
+      "salary_min": 96039.34,
+      "salary_max": 96039.34,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-04",
+      "source_url": "https://www.adzuna.com/land/ad/5989975507?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=91BA12CB8BF56908C76BBE14509DDDABC0A4688E",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993735106",
+      "title": "Wireless Software Engineer",
+      "company": "SIGNin Solutions Inc.",
+      "location": "Bee Cave, Travis County",
+      "description": "Role - Wireless Software Engineer Locations: Austin TX, Cupertino CA, San Diego CA, Los Angeles CA, Redmond WA. Required Qualifications \u2022 Bachelor's or Master's degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field. \u2022 6 years of experience in software development for wireless communication systems. \u2022 Strong software development experience in C/C++ and Python. \u2022 Experience developing software in Linux environments. \u2022 Solid understanding of 4G LTE, 5G NR, or\u2026",
+      "salary_min": 102684.19,
+      "salary_max": 102684.19,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993735106?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=C32B515D653F5867B22031DD6F359542E21D593B",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5989978241",
+      "title": "Wireless Software Engineer",
+      "company": "Rapsys Technologies",
+      "location": "Bee Cave, Travis County",
+      "description": "What You'll Do Design, develop, and enhance software features within wireless communication systems and protocol stacks. \u2022 Develop production-quality software in C/C++ and Python for Linux-based environments. \u2022 Analyze and debug complex issues across Layer 1 (PHY), Layer 2 (MAC/RLC/PDCP), and Layer 3 (RRC/NAS) protocols. \u2022 Investigate and troubleshoot issues across the full protocol stack, including areas outside your primary domain expertise, collaborating with development teams to drive root-\u2026",
+      "salary_min": 133212.61,
+      "salary_max": 133212.61,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-04",
+      "source_url": "https://www.adzuna.com/land/ad/5989978241?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=C4BF270DDF0C38184876F591398B439EE3CED0D8",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5989973342",
+      "title": "Principal Platform Software Engineer",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "description": "Job Description Join the team building Oracle Cloud Infrastructure's state of the art observability platform, powering visibility and operational intelligence for both OCI's internal cloud services and customers running mission-critical workloads on OCI. OCI Logging and Monitoring serve as foundational platforms used by OCI engineering teams to operate and troubleshoot hundreds of cloud services while also enabling customers to monitor, analyze, and gain insights into their own applications and\u2026",
+      "salary_min": 169432.31,
+      "salary_max": 169432.31,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-04",
+      "source_url": "https://www.adzuna.com/land/ad/5989973342?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=EFC2A2323786B7266FDF7ED056E9DC8A0D0A0D77",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5973283151",
+      "title": "Senior Platform Software Engineer",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "description": "Job Description As a Software Developer 3 (IC3) in Oracle Cloud Infrastructure (OCI), you will design, develop, and operate highly scalable, secure, and reliable cloud services. You will work with senior engineers and architects to build distributed systems that power Oracle Cloud while taking ownership of well-defined service components from design through production operations. Responsibilities Key Responsibilities Design, develop, test, and maintain cloud-native services and microservices. B\u2026",
+      "salary_min": 128788.69,
+      "salary_max": 128788.69,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-20",
+      "source_url": "https://www.adzuna.com/land/ad/5973283151?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=57C5002DEFA5F7C2E6857BECFF919DC50276F9E4",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502432",
+      "title": "Principal Software Engineer - Search Infra",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Were looking for a Principal Software Engineer to join the Elasticsearch - Search Infra team. This globally-distributed team of experienced engineers focuses on delivering a robust and feature-rich search experience, including contributing to improving the search experience in Lucene. This is a principal software engineering role that entails using your vast knowledge in this space in order to define, direct, and build the next generation of Elasticsearch capabilities. This role provides techni\u2026",
+      "salary_min": 164913.6,
+      "salary_max": 164913.6,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502432?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=143F062D15A00E37DEAE033D9EA211AF161881F6",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5983861164",
+      "title": "Senior Principal Software Engineer, Ruby",
+      "company": "Procore",
+      "location": "Bee Cave, Travis County",
+      "description": "We\u2019re looking for a Senior Principal Software Engineer to join Procore\u2019s Workflows team. In this role, you\u2019ll have the unique opportunity to drive the next generation of construction platform initiatives in a global SaaS infrastructure. You\u2019ll work with our dedicated and talented team spanning Engineering, Product Management, UX and Architects to create and scale the next generation Procore experience on our web platform. You\u2019ll bring your deep experience in Web, Backend, UI/UX, Micro Front-end\u2026",
+      "salary_min": 223762.23,
+      "salary_max": 223762.23,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-30",
+      "source_url": "https://www.adzuna.com/land/ad/5983861164?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=0E915A38469B2F13FCC57070AB52C9D2EE30B7DF",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5983862005",
+      "title": "Senior Software Engineer, AI Platform",
+      "company": "Procore",
+      "location": "Bee Cave, Travis County",
+      "description": "Procore Technologies is the leading technology partner for every stage of construction. We empower construction teams to drive efficiency and mitigate risk through actionable AI & data-driven insights. For over 20 years, we have been transforming the industry with purpose-built solutions for construction professionals and we\u2019re looking for talented people to help us build together. We are looking for a Senior Software Engineer to ensure the platform infrastructure powering our AI agents remains\u2026",
+      "salary_min": 202331.12,
+      "salary_max": 202331.12,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-30",
+      "source_url": "https://www.adzuna.com/land/ad/5983862005?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=C275CC30AA5BAD6F0F8A3EC4C749C433DE1E0F87",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502929",
+      "title": "Principal Software Engineer - Vector Search",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Were looking for a Principal Software Engineer to join the Elasticsearch - Search team. This globally-distributed team of expert engineers focuses on delivering a robust and feature-rich search experience, including contributing to improving the search experience in Lucene. This is a principal software engineering role that focuses on enhancing the vector similarity search functionality within Elasticsearch, covering the design and implementation of new vector search features, enhancements to e\u2026",
+      "salary_min": 126200.05,
+      "salary_max": 126200.05,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502929?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=CFC48408EA3402BB00CE815EBE30832C75976575",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5983861431",
+      "title": "Principal Software Engineer - Infrastructure Platform",
+      "company": "Procore",
+      "location": "Bee Cave, Travis County",
+      "description": "We are looking for a Principal Software Engineer to join Procore\u2019s Government Engineering team as the technical lead for how our FedRAMP platform is provisioned, organized, and governed. This is a hands-on architecture and engineering role: you will set the direction for infrastructure as code across the authorization boundary, build the provisioning systems that stamp out compliant accounts, environments, and clusters, and write the software that makes that infrastructure self-service, auditab\u2026",
+      "salary_min": 222582.08,
+      "salary_max": 222582.08,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-30",
+      "source_url": "https://www.adzuna.com/land/ad/5983861431?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=526FDBD496880D831B4C5DF210C01FD9B3377E0A",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502952",
+      "title": "Senior Software Engineer - Performance Tuning",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 162679.22,
+      "salary_max": 162679.22,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502952?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=93D269F7C53DA35572CB8DA0CDD24A277DA78FBB",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502930",
+      "title": "Principal Software Engineer - Performance Tuning",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 193661.53,
+      "salary_max": 193661.53,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502930?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=A1E9C53351C9B56FA4BD63F782B1AAED74743185",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502129",
+      "title": "Principal Software Engineer - Storage Engine",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 176047.38,
+      "salary_max": 176047.38,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502129?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=354CB57DB135CD2BED195115F74160853AF67241",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502878",
+      "title": "Senior Software Engineer - Vector Search",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 117713.63,
+      "salary_max": 117713.63,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502878?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=4E3022AD0CD6F3F8250A8D6EFB7F10D65D6557B9",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5988076392",
+      "title": "C++ Software Engineer- Global Market Maker",
+      "company": "Oxford Knight",
+      "location": "Bee Cave, Travis County",
+      "description": "Salary Range: Up to $200k base bonus Locations: New York City, Chicago or Austin My client is a tech-focused market-maker with groundbreaking success in the high frequency trading space, looking to hire Software Engineers for their HFT team focused on designing, improving and executing fully automated trading strategies using machine learning. In this role, you'll own complex technical projects and help shape the direction of the trading infrastructure. As a software engineer at this firm, you\u2026",
+      "salary_min": 219693.31,
+      "salary_max": 219693.31,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-03",
+      "source_url": "https://www.adzuna.com/land/ad/5988076392?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=A47EFB34E7079FFAE32AF0BA36331256885018D6",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5998555187",
+      "title": "Senior Integration Software Engineer",
+      "company": "Apex Systems",
+      "location": "Bee Cave, Travis County",
+      "description": "Job: 3052534 Job Description: Senior Integration Software Engineer Location: Temple, TX or Austin, TX (Hybrid) Schedule: Hybrid, minimum 3 days onsite About the Role We are seeking a highly skilled Senior Integration Software Engineer to help design, build, and scale our cloud-native Enterprise Integration Hub (EIH) on Google Cloud Platform (Google Cloud Platform) . The EIH serves as the foundation for real-time, event-driven integration across enterprise applications and supports critical supp\u2026",
+      "salary_min": 126806.4,
+      "salary_max": 126806.4,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-10",
+      "source_url": "https://www.adzuna.com/land/ad/5998555187?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=744AA0AD3B85667B5DBBE1204EB198EB71ECD8BF",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5963697715",
+      "title": "Software Engineer(C,C++)",
+      "company": "CompNova",
+      "location": "Bee Cave, Travis County",
+      "description": "Hi, Job Title: Software Engineer (C,C++) Location: Austin, TX / Cupertino,CA / San Diego,CA / Los Angeles,CA / Redmond,WA Duration: 12 months with high possibility of extension. Job Description 5G-Advanced_Wireless Software Engineer \u2013 Forward Deployment Engineer Team Experience 6 years in software development for wireless communication systems Focus Area 5G-Advanced / next-generation wireless; protocol-stack software development Key Skills C/C++, Python, Linux, 3GPP Layers 1\u20133 (PHY, MAC, RLC, P\u2026",
+      "salary_min": 97722.88,
+      "salary_max": 97722.88,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-12",
+      "source_url": "https://www.adzuna.com/land/ad/5963697715?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=3CEE7D215AF35BAFF565650B88900B280D97993A",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502239",
+      "title": "Senior Software Engineer II, Cloud Security",
+      "company": "Qualia",
+      "location": "Bee Cave, Travis County",
+      "description": "At Qualia, weve built the leading B2B real estate technology that transforms the home buying and selling experience into a simple, secure, and enjoyable process. Our SMB and Enterprise products bring together users from across the real estate ecosystem\u2014homebuyers and sellers, lenders, title and escrow agents, and real estate agents\u2014onto a single shared digital closing platform, providing greater clarity and transparency to real estate transactions. Today, through our business customers across t\u2026",
+      "salary_min": 158043.7,
+      "salary_max": 158043.7,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502239?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=DE371EC2646B14B89A621D506D840C062346E524",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "6000390924",
+      "title": "Senior Software Engineer, Core Infrastructure",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "description": "Job Description Oracle Cloud Infrastructure's Cross Domain Solutions (CDS) team builds the software that delivers updates and other approved artifacts into isolated cloud regions. Our platform inspects content and enforces transfer policy at security boundaries so teams can update and operate cloud services in environments without internet access. You'll design and build the services that make this possible. A core challenge is making transfers safe and recoverable when connectivity is limited \u2026",
+      "salary_min": 215174.66,
+      "salary_max": 215174.66,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-11",
+      "source_url": "https://www.adzuna.com/land/ad/6000390924?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=610BFEC149054D3406B2FDDEB7682F532A717059",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5991300544",
+      "title": "Senior Software Engineer \u2013 Java & API Security",
+      "company": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "description": "At Schwab, you\u2019re empowered to make an impact on your career. Here, innovative thought meets creative problem solving, helping us challenge the status quo and transform the finance industry together. We believe in the importance of in-office collaboration and fully intend for the selected candidate for this role to work on site in the specified location(s). As a Software Engineer supporting Identity and API platforms, you will build and operate high-throughput, low-latency Java services that pr\u2026",
+      "salary_min": 135461.72,
+      "salary_max": 135461.72,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-05",
+      "source_url": "https://www.adzuna.com/land/ad/5991300544?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=01EA821FD4F5CDBABC425E8D96E3AE8419576541",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5898538589",
+      "title": "Senior AI Software Engineer with Java",
+      "company": "Purview Services",
+      "location": "Bee Cave, Travis County",
+      "description": "Job Title: Java Backend Developer with AI/DLC Location: Austin, TX or Southlake, TX. Duration: 6 to 12 Months Employment Type: Contract-to-Hire Experience: 10 Years Job Overview We are looking for an experienced Java Backend Developer with AI/DLC experience to design, develop, and maintain scalable backend applications and microservices. The ideal candidate will be a strong Java/Spring Boot backend engineer first , with hands-on experience using modern AI tools and Generative AI capabilities to\u2026",
+      "salary_min": 130034.7,
+      "salary_max": 130034.7,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-09-25",
+      "source_url": "https://www.adzuna.com/land/ad/5898538589?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=BA8F9DD48D088A96644DB79400E345F19B5FFF7B",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5903044904",
+      "title": "Backend Software Engineer (In-person interviews)",
+      "company": "IrisLogic, Inc",
+      "location": "Bee Cave, Travis County",
+      "description": "Location: Austin, TX ( Local candidates who can go for in-person interviews) Responsibilities: Design, develop, and maintain robust backend services using .NET Core and C#, focusing on high-performance, scalable applications that support client's innovative products. Build and optimize RESTful APIs to enable seamless integration between services, frontend applications Write efficient SQL queries in MySQL to manage complex data operations, ensuring data integrity and performance in large-scale e\u2026",
+      "salary_min": 92447.38,
+      "salary_max": 92447.38,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-09-29",
+      "source_url": "https://www.adzuna.com/land/ad/5903044904?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=044D28AF3C4B338340414862A0F5E042A657E8D0",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5890075272",
+      "title": "Senior Software Engineer, Online Security & Identi",
+      "company": "Judge Group, Inc.",
+      "location": "Bee Cave, Travis County",
+      "description": "Location: Austin, TX Salary: $65.00 USD Hourly - $70.00 USD Hourly Description: Our client is currently seeking a Senior Software Engineer, Online Security & Identity Location : Hybrid in Austin, TX (On-site 4 days per week) Job Type : 3 months (strong possibility for extension) About the job As a hands-on Lead Developer on our Online Security Technologies team, you will drive the design, development, and operational excellence of a mission-critical enterprise authentication platform. In this r\u2026",
+      "salary_min": 155810.84,
+      "salary_max": 155810.84,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-09-18",
+      "source_url": "https://www.adzuna.com/land/ad/5890075272?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=D2AD7ED5C48BDBE7351C149AABB989596B13BD71",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5843081387",
+      "title": "Principal Software Engineer - AI Infra Compute",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "description": "Job Description Description OCI (Oracle Cloud Infrastructure) AI Infrastructure is at the forefront of building a cutting-edge, ultra-high-performance GPU platform designed to support AI/ML/HPC workloads. This is your chance to be part of the AI revolution, creating systems that allow customers to scale from tens to thousands of GPUs without compromising performance. Our team is the GPU Availability and Monitoring team in the Compute Org. we are responsible for designing and developing architec\u2026",
+      "salary_min": 246859.47,
+      "salary_max": 246859.47,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-08-15",
+      "source_url": "https://www.adzuna.com/land/ad/5843081387?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=8BB9E397D46D4B58D2C64BDA36F500E7258E10B7",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5951288642",
+      "title": "Senior Software Engineer, Identity & Access Manage",
+      "company": "Judge Group, Inc.",
+      "location": "Bee Cave, Travis County",
+      "description": "Location: Austin, TX Salary: $70.00 USD Hourly - $75.00 USD Hourly Description: Our client is currently seeking a Senior Software Engineer, Identity & Access Management (CIAM) Location : Hybrid in Austin, TX/ Westlake, TX or Denver, CO (4 days a week onsite) Duration : 12 months with possibility for extension About the Role As a Senior Software Engineer specializing in Identity and Customer Identity & Access Management (CIAM), you will design, build, and operate mission-critical, high-throughpu\u2026",
+      "salary_min": 269108.94,
+      "salary_max": 269108.94,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-02",
+      "source_url": "https://www.adzuna.com/land/ad/5951288642?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=1144121695927611AF30221F1C51D49E327BF87F",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5816120312",
+      "title": "Senior Lead Software Engineer - Open BMC",
+      "company": "Celestica International LP",
+      "location": "Bee Cave, Travis County",
+      "description": "Req ID: 138788 Region: Americas Country: USA State/Province: Texas City: Austin Summary Celestica is looking for a dynamic software engineer who is passionate about working closely with the HW/SW interface toenable management of a fleet of devices in tomorrow's data center environments. The person needs be very conversant withboard management controllers, low level drivers and capable of mentoring a team of engineers. The Senior Lead Engineer, Software will work in cross functional teams with c\u2026",
+      "salary_min": 172513.27,
+      "salary_max": 172513.27,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-07-25",
+      "source_url": "https://www.adzuna.com/land/ad/5816120312?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=F79531D59831DF96B0E769A2CD9846014D4740AC",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5929536486",
+      "title": "Principal Application Software Engineer, Java & Cloud",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "description": "Job Description Oracle Cloud Infrastructure (OCI) is looking for a Principal Application Software Engineer to help develop and evolve TDMS, a mission-critical software suite supporting manufacturing test-record management. In this role, you will apply strong Java backend and middle-tier engineering skills to design, build, troubleshoot, and enhance applications that support critical business operations. You will work across the application development lifecycle, partnering with engineers and st\u2026",
+      "salary_min": 121859.93,
+      "salary_max": 121859.93,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-10-15",
+      "source_url": "https://www.adzuna.com/land/ad/5929536486?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=16954350F8DFF40390B625DB5B30CEFA74973B32",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5990067081",
+      "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "description": "Job Description The Role We're looking for a Senior Software Engineer to join our team in Austin, TX. This team builds and maintains the heart of NetSuite's Enterprise Resource Planning (ERP) system: our customers' ability to take orders and send invoices. Behind these everyday transactions lies a wide range of billing needs, from project milestones and recurring subscriptions to usage-based charges, each with its own timing, pricing, and invoicing requirements. Our global ERP engineering team \u2026",
+      "salary_min": 153715.64,
+      "salary_max": 153715.64,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-04",
+      "source_url": "https://www.adzuna.com/land/ad/5990067081?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=7018C095B956293E2317F2609264D3D4F4850588",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502454",
+      "title": "Senior Software Engineer - Query Engine, Database Internals",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 117234.92,
+      "salary_max": 117234.92,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502454?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=99D2D7FFF21737EECED8FF5FFB35EEFB606A74C4",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502328",
+      "title": "Senior Software Engineer - IAM - Control Plane - Platform",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 101979.78,
+      "salary_max": 101979.78,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502328?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=4AC12E959452FCBA8D6283890BF36877E89153B7",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502250",
+      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 105850.22,
+      "salary_max": 105850.22,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502250?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=B075FECBF172DF683EFE8580E2ABE7C930079B34",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502921",
+      "title": "Principal Software Engineer I - Platform Billing Core",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 160510.78,
+      "salary_max": 160510.78,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502921?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=9A7F32B82F8081DB3C7555071562106C78A3BD3D",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5993502915",
+      "title": "Senior Software Engineer - Storage Engine, Database Internals",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2026",
+      "salary_min": 172202.61,
+      "salary_max": 172202.61,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-07",
+      "source_url": "https://www.adzuna.com/land/ad/5993502915?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=1965E74F243C9E5847C4F31B1397E8E4A77B62BD",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5963355421",
+      "title": "Senior Staff Software Engineer, Browser (New Products)",
+      "company": "Mozilla",
+      "location": "Bee Cave, Travis County",
+      "description": "Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we\u2019re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we\u2019re doi\u2026",
+      "salary_min": 139979.97,
+      "salary_max": 139979.97,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-12",
+      "source_url": "https://www.adzuna.com/land/ad/5963355421?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=3CD0B1012C0D686C1496976E884B3673BA11EAC8",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5959294254",
+      "title": "2027 Summer Intern - Technology Analyst, Software Engineering",
+      "company": "PIMCO",
+      "location": "Bee Cave, Travis County",
+      "description": "We are a leading global asset management firm with over 3,000 employees across 20 offices in 15 countries; we help millions of investors around the world pursue their financial goals. We hire critical thinkers. People who thrive in a collaborative culture like ours where we solve real problems while building the future of finance. You Are excited to be part of a vibrant engineering community that values diversity, hard work, and continuous learning. Love solving complex real-world business prob\u2026",
+      "salary_min": 56883.09,
+      "salary_max": 56883.09,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-09",
+      "source_url": "https://www.adzuna.com/land/ad/5959294254?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=0062A4B3264239E55EB6D0A032BBC857888ACACF",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5964988857",
+      "title": "Software Engineer",
+      "company": "h2o.ai",
+      "location": "Austin, Travis County",
+      "description": "H2O.ai is on a mission to democratize AI for Good. As the world\u2019s leading agentic AI company, H2O.ai converges Generative and Predictive AI to help enterprises and public sector agencies develop purpose-built Agents, SLMs, and solutions on their private data. With a focus on secure, compliant, and infrastructure-flexible Sovereign AI deployments, H2O.ai delivers solutions that align with the highest standards of data privacy and control. Its open-source technology is trusted by over 20,000 orga\u2026",
+      "salary_min": 238504.17,
+      "salary_max": 238504.17,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-11-13",
+      "source_url": "https://www.adzuna.com/details/5964988857?utm_medium=api&utm_source=94552b21",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    },
+    {
+      "id": "5989972318",
+      "title": "Full Stack Software Engineer - AI @ Austin, TX",
+      "company": "VBEST Software Inc",
+      "location": "Bee Cave, Travis County",
+      "description": "Full Stack Software Engineer - AI Austin TX (Onsite) 12 months to join a growing technology team. This is an excellent opportunity for a strong full-stack developer who is excited about using AI-assisted development tools and building modern applications powered by large language models and emerging AI technologies. What You\u2019ll Be Doing Build and enhance full-stack applications using Java and React . Develop AI-powered features and applications using modern LLMs, APIs, and AI frameworks . Integ\u2026",
+      "salary_min": 104948.49,
+      "salary_max": 104948.49,
+      "currency": "USD",
+      "period": "annual",
+      "posted_date": "2026-12-04",
+      "source_url": "https://www.adzuna.com/land/ad/5989972318?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=0EE534083602471584BA0E3749A6D2D221F8DBAE",
+      "source": "Adzuna",
+      "raw_salary_is_predicted": true
+    }
+  ],
+  "markdown_report": "# Talent Market Intelligence Brief: Software Engineer\n**Location:** Austin, Texas | **Currency:** USD\n*Generated by Hirelytics \u2014 Know the market. Hire smarter. (2026-12-13T13:37:31.807447Z)*\n\n## Executive Summary\nThe Austin, Texas software engineering market shows solid activity with 179 total unique postings and a 100% salary disclosure rate. Compensation is competitive, featuring a median salary of $144,826.16 and a middle 50% range between $117,182.67 and $175,582.54.\n\n## Hiring Outlook\n- **Rating:** **Competitive** (Confidence: High)\n- **Assessment:** 179 active postings across multiple employers indicate multi-employer competition where compensation and clear skill positioning matter.\n- **Methodology Note:** Job-posting volume is only a proxy for market demand and does not directly measure the supply of available qualified candidates.\n\n## Demand & Posting Volume\n- **Total Unique Postings Analyzed:** 179\n- **Posted in Last 7 Days:** 51\n- **Posted in Last 30 Days:** 89\n- *Job posting counts reflect active advertisements retrieved during this run and serve as a proxy for demand rather than exact hiring headcount.*\n\n### Top Hiring Employers\n| Employer | Active Postings | Share |\n|---|---:|---:|\n| Oracle Corporation | 12 | 6.7% |\n| Elastic | 12 | 6.7% |\n| Oracle | 9 | 5.0% |\n| Charles Schwab | 5 | 2.8% |\n| IBM | 4 | 2.2% |\n| Levi, Ray & Shoup | 4 | 2.2% |\n| Hired Recruiters | 4 | 2.2% |\n| Year Up United | 4 | 2.2% |\n| Maximus Inc. | 3 | 1.7% |\n| Procore | 3 | 1.7% |\n\n## Compensation Benchmarks (USD, annual)\n- **Salary Disclosure Rate:** 100.0% (179 of 179 postings)\n- **Median Salary:** $144,826\n- **Middle 50% Band (Q1\u2013Q3):** $117,183 \u2013 $175,583\n- **Observed Range (Min\u2013Max):** $56,883 \u2013 $299,000\n- *Note:* Postings without disclosed salaries were excluded from statistics (never treated as zero).\n\n## Most Requested Skills\n| Skill | Postings Mentioning | Share | Confidence |\n|---|---:|---:|---|\n| Artificial Intelligence | 35 | 19.6% | High |\n| Software Engineering | 29 | 16.2% | High |\n| Software Development | 18 | 10.1% | High |\n| Full-Stack | 17 | 9.5% | High |\n| Cloud Computing | 14 | 7.8% | High |\n| Java | 10 | 5.6% | High |\n| Automation | 8 | 4.5% | Medium |\n| Backend Development | 8 | 4.5% | Medium |\n| Debugging | 8 | 4.5% | Medium |\n| Linux | 8 | 4.5% | Medium |\n| Python | 8 | 4.5% | Medium |\n| REST APIs | 7 | 3.9% | Medium |\n| Software Architecture | 7 | 3.9% | Medium |\n| Software Testing | 7 | 3.9% | Medium |\n| C# | 5 | 2.8% | Medium |\n\n## Evidence-Backed Market Insights\n### 1. High Demand for Artificial Intelligence Skills *(Confidence: High | Supporting postings: 35)*\nArtificial Intelligence is the most frequently requested skill, appearing in 19.6% of all active postings in the market.\n- **Evidence:** Appears in 35 out of 179 total postings.\n- **Sources:** 5996272974, 5996272946\n\n### 2. Top Employers Driving Market Volume *(Confidence: High | Supporting postings: 24)*\nOracle Corporation and Elastic lead employer demand in the region, each representing 6.7% of the total active posting volume.\n- **Evidence:** Oracle Corporation and Elastic each account for 12 postings.\n- **Sources:** Oracle Corporation, Elastic\n\n## Recommendations\n- **Suggested Job Title:** Software Engineer\n- **Suggested Salary Band:** $117,182 - $175,582 USD\n- **Top Skills to Prioritize:** Artificial Intelligence, Software Engineering, Software Development, Full-Stack, Cloud Computing\n- **Sourcing Strategy:** Target candidates with modern full-stack and cloud computing competencies, while emphasizing AI capabilities to attract top-tier talent in the competitive Austin market.\n- **Rationale:** Grounded in the middle 50% salary spread ($117,182.67 to $175,582.54) and top skill prevalence led by Artificial Intelligence (19.6%) and Software Engineering (16.2%).\n\n## Clarification Q&A\n- **Q (role):** What specific engineering discipline are you hiring for?\n  - **A:** Software Engineer\n- **Q (location):** Which specific city or region in Texas are you targeting for this role?\n  - **A:** Austin, Texas\n\n## Run Notes, Assumptions & Limitations\n- **Thread ID:** `sample-ambiguous-request`\n- **Search Queries Executed:** Software Engineer @ Austin, Texas (p1, us), Software Engineer @ Austin, Texas (p2, us), Software Developer @ Austin, Texas (p1, us), Full Stack Software Engineer @ Austin, Texas (p1, us)\n- **Raw Postings Retrieved:** 200\n- **Unique Postings Analyzed:** 179\n- **Search Broadening Retries:** 0\n- **Batch Processing (>200):** No\n### Assumptions\n- Clarification for 'seniority' was left blank; proceeded with 'broad default'.\n- Defaulted currency to USD based on target location 'Austin, Texas' (not explicitly specified by user).\n### Data Sources & Limitations\n- Sample size is limited to 179 unique postings within the specified geographic scope of Austin, Texas.\n- Data reflects point-in-time active advertisements which may fluctuate over time.\n- Job postings measure advertised hiring demand and do not directly measure qualified candidate supply.\n\n## Sample Source Postings (Top 15)\n| Title | Employer | Location | Posted | Salary | Link |\n|---|---|---|---|---|---|\n| Confluent - Staff Software Engineer - Infrastructure | IBM | Austin, Travis County | 2026-12-09 | $161,000\u2013$299,000 (annual) | [View](https://www.adzuna.com/land/ad/5996272974?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3) |\n| Confluent Senior Software Engineer II, Secure Compute | IBM | Austin, Travis County | 2026-12-09 | $131,000\u2013$245,000 (annual) | [View](https://www.adzuna.com/land/ad/5996272946?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=94B383DE8325A9C39CCF333A8B7EE119C0489865) |\n| Software Engineer | Jobot | Austin, Travis County | 2026-11-23 | $120,000\u2013$150,000 (annual) | [View](https://www.adzuna.com/land/ad/5975947797?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB) |\n| Architect Software Engineer | Housecall Pro | Bee Cave, Travis County | 2026-12-08 | $178,100\u2013$178,100 (annual) | [View](https://www.adzuna.com/land/ad/5994772344?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16) |\n| Software Engineers - Remote | Levi, Ray & Shoup | Bee Cave, Travis County | 2026-08-31 | $124,993\u2013$124,993 (annual) | [View](https://www.adzuna.com/land/ad/5863093215?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=0A88DFCD95E1904B0FB0CFBD92FC8E5D844B3D7B) |\n| Staff Software Engineer | dbt Labs | Bee Cave, Travis County | 2026-12-09 | $137,462\u2013$137,462 (annual) | [View](https://www.adzuna.com/land/ad/5996233668?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=3DEFFA7812012CFBA687245655CD15B220ED94EE) |\n| Principal Software Engineer | Jobot | Austin, Travis County | 2026-12-08 | $175,000\u2013$225,000 (annual) | [View](https://www.adzuna.com/land/ad/5994422570?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=63B44792F286656440A774E891C2791392ECF23C) |\n| Java Software Engineer | Charles Schwab | Bee Cave, Travis County | 2026-12-09 | $147,701\u2013$147,701 (annual) | [View](https://www.adzuna.com/land/ad/5996234281?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F) |\n| Senior Software Engineer - Remote | Levi, Ray & Shoup | Bee Cave, Travis County | 2026-08-30 | $186,310\u2013$186,310 (annual) | [View](https://www.adzuna.com/land/ad/5862367266?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=1DC77E876B10328CBC2A68B5AE8675205703994E) |\n| Senior Staff Software Engineer | Housecall Pro | Bee Cave, Travis County | 2026-12-08 | $204,903\u2013$204,903 (annual) | [View](https://www.adzuna.com/land/ad/5994772126?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E) |\n| Senior Software Engineer, Orchestration | dbt Labs | Bee Cave, Travis County | 2026-12-03 | $98,257\u2013$98,257 (annual) | [View](https://www.adzuna.com/land/ad/5988225894?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=40AC158D593C42797A60AA3CA9BF05CACFA93097) |\n| Software Engineer II - Remote | Levi, Ray & Shoup | Bee Cave, Travis County | 2026-08-31 | $118,032\u2013$118,032 (annual) | [View](https://www.adzuna.com/land/ad/5863092561?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=B0D8F04D81238831C0D3717F281DB2B640D6C8B4) |\n| Senior Software Engineering Manager | Maximus Inc. | Bee Cave, Travis County | 2026-11-04 | $112,419\u2013$112,419 (annual) | [View](https://www.adzuna.com/land/ad/5953316538?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=5E373669C0B56B17B552C711285B2CA901FAC33E) |\n| Wireless Software Engineer | Congensys Corp. | Bee Cave, Travis County | 2026-12-04 | $96,039\u2013$96,039 (annual) | [View](https://www.adzuna.com/land/ad/5989975507?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=91BA12CB8BF56908C76BBE14509DDDABC0A4688E) |\n| Wireless Software Engineer | SIGNin Solutions Inc. | Bee Cave, Travis County | 2026-12-07 | $102,684\u2013$102,684 (annual) | [View](https://www.adzuna.com/land/ad/5993735106?se=5sYSQvr28RGsx-hMBtl7-g&utm_medium=api&utm_source=94552b21&v=C32B515D653F5867B22031DD6F359542E21D593B) |\n"
 }
