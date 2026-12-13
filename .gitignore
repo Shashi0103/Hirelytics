@@ -27,7 +27,6 @@ yarn-error.log*
 
 # Confidential / Assessment docs & local artifacts
 *.pdf
-!docs/architecture.pdf
 *.local
 .DS_Store
 Thumbs.db
